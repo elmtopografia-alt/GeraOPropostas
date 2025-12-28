@@ -1,0 +1,2 @@
+# GeraOPropostas
+Gerador de Propostas
